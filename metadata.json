@@ -1,0 +1,6 @@
+{
+  "name": "Asistencia Biométrica",
+  "description": "Sistema self-hosted de control de asistencia por reconocimiento facial en navegador con PWA offline, SQLite y panel de administración.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
